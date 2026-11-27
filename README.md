@@ -1,14 +1,12 @@
 ## YuQio
-Design & Code Lover / Student 
+06🇯🇵 Design & Code / Student 
 
 ---
-## 技術スタック
-- Html/css, React, Typescript, JS, 
-- Claude code
+## 使う言語
+- Html/CSS, Typescript, JS, Python
 
 ---
-## 趣味・特技
-- AI活用・絵描き・読書
+## 趣味
+- AI活用・絵描き・開発
 
----
-過去作品は以下から
+
