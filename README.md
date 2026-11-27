@@ -1,5 +1,5 @@
 ## YuQio
-06🇯🇵 Design & Code / Student 
+06🎌 Design & Code / Student 
 
 ---
 ## 使う言語
